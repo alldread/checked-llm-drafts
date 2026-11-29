@@ -40,10 +40,6 @@ flowchart TD
 - A daily cap on model drafts, a per address hourly limit, and a screen for injection attempts before any model call.
 - Roughly half a cent to a cent per plan.
 
-## What it does not solve
-
-The validator proves that a number was allowed. It cannot prove that a sentence inferred about the visitor's company is true. Lines that describe "where you are today" are the weak point, and I would label those as observations to confirm, not facts.
-
 ## Tests
 
 646 automated tests pass, including 83 on the engine and an evaluation harness that saves real outputs for comparison between versions.
